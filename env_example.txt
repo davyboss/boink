@@ -1,0 +1,24 @@
+# API settings
+API_BASE_URL=https://inkpredict.vercel.app/api
+MARKET_ID=109
+
+# Trading settings
+# Min and max amount per single bet
+MIN_BET_AMOUNT=0.01
+MAX_BET_AMOUNT=1.0
+
+# Min and max number of bets per run
+# The bot will randomly pick the number of bets in this range
+MIN_BETS_COUNT=1
+MAX_BETS_COUNT=3
+
+# Min and max interval between bets (seconds)
+# The bot will randomly pick an interval in this range
+MIN_BET_INTERVAL_SECONDS=50
+MAX_BET_INTERVAL_SECONDS=70
+
+# Use random markets (true/false)
+RANDOM_MARKETS=true
+
+# Logging
+LOG_LEVEL=INFO
